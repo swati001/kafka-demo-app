@@ -1,0 +1,9 @@
+{
+  "type": "record",
+  "name": "OrderEvent",
+  "namespace": "com.example.avro",
+  "fields": [
+    { "name": "id", "type": "string" },
+    { "name": "payload", "type": "string" }
+  ]
+}
